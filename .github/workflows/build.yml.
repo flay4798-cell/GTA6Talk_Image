@@ -1,5 +1,5 @@
 # Сборка RobberyBlipLoader.asi на бесплатной Windows-машине GitHub: загрузите папку в репозиторий, вкладка Actions → Build → Artifacts.
-name: .github/workflows/
+name: Build ASI
 on: [push, workflow_dispatch]
 jobs:
   build:
