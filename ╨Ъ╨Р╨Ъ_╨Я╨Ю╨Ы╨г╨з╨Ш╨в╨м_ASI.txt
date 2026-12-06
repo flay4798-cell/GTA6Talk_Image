@@ -1,0 +1,8 @@
+Получить RobberyBlipLoader.asi без установки программ (через GitHub):
+
+1. Зайдите на github.com (если нет аккаунта — зарегистрируйтесь, это бесплатно).
+2. Нажмите "+" → "New repository", назовите, например, blip, нажмите "Create repository".
+3. На странице репозитория нажмите "uploading an existing file".
+4. Перетащите в окно ВСЁ содержимое этой папки (папки src, test, .github и файл build.bat), нажмите "Commit changes".
+5. Откройте вкладку "Actions" → дождитесь зелёной галочки у "Build" (1–2 минуты) → откройте её → внизу "Artifacts" → скачайте "RobberyBlipLoader".
+6. Внутри архива лежит RobberyBlipLoader.asi — положите его рядом с GTA5.exe.

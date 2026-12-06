@@ -1,0 +1,12 @@
+# Сборка RobberyBlipLoader.asi на бесплатной Windows-машине GitHub: загрузите папку в репозиторий, вкладка Actions → Build → Artifacts.
+name: Build
+on: [push, workflow_dispatch]
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ilammy/msvc-dev-cmd@v1
+      - run: cmd /c build.bat
+      - uses: actions/upload-artifact@v4
+        with: { name: RobberyBlipLoader, path: RobberyBlipLoader.asi }
