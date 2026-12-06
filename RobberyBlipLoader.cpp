@@ -26,7 +26,7 @@
 #endif
 
 // ---------- настройки (config.ini) ----------
-static std::wstring g_dir;                 // <папка игры>\scripts\RobberyHouses\
+static std::wstring g_dir;                 // <папка игры>\scripts\RobberyHouses
 static std::wstring g_iconPath;
 static int  g_col = 3, g_row = 5;          // ячейка листа: 3,5 = radar_property_takeover (blip 176), определено по вашему minimap.gfx
 static unsigned long long g_expectHash = 0x9e76cd68d092cca3ULL;   // FNV-1a 64 исходного листа из вашего minimap.ytd
